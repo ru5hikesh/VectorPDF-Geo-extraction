@@ -201,6 +201,12 @@ If you find a bug or have an idea for improving the extraction process:
 
 GitHub: [@ru5hikesh](https://github.com/ru5hikesh)
 
+## License
+
+This project is licensed under the [GNU Affero General Public License v3.0 or later](LICENSE.md).
+
+---
+
 ---
 
 <p align="center">
